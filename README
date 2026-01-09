@@ -1,0 +1,6 @@
+Installation steps:
+
+- Install Docker from https://www.docker.com/get-started
+- Clone the repository
+- Recommended: Use VSCode with the Docker extension for easier management
+

@@ -1,0 +1,9 @@
+{
+  "name": "CORSIKA 8",
+  "image": "corsika/devel:u-24.04-clang",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools", "ms-vscode.cmake-tools"]
+    }
+  }
+}
